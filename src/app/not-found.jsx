@@ -12,7 +12,7 @@ const NotFound = () => {
 
             <div className="text-center">
                 <h2 className='text-[#001931] text-3xl font-semibold'>
-                    Oops, page not found!
+                    Ooh, page not found!
                 </h2>
                 <p className='text-[#627382]'>
                     The page you are looking for is not available.
